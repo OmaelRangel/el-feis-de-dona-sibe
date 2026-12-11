@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "estado": "al aire",
+  "publicaciones": [
+    {
+      "fecha": "2026-10-25",
+      "voz": "Vicenta",
+      "titulo": "Premium recibió entrega mientras el resto hacía fila",
+      "texto": "La aplicación decía “servicio suspendido”, pero los camiones sin logotipo entraban por atrás. Cambiaron la prioridad antes de que faltara el inventario. ¡Qué oportuno! Quiero ver quién autorizó esa ruta y cuánto costó.",
+      "fuente": "Aplicación de reparto · captura del historial de entregas",
+      "imagen": "https://images.unsplash.com/photo-1777621728011-1c2230146287?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "me_gusta": 118
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Sibella",
+      "titulo": "La cámara 07 pierde un segundo; C5 se lleva seis minutos",
+      "texto": "Dos copias tienen la silueta a las 03:07:14. La del C5 se brinca hasta las 03:13. Si eso es un error de exportación, que me enseñen el archivo original; con una explicación de pasillo no alcanza.",
+      "fuente": "C5 · copia del archivo CAM 07",
+      "imagen": "https://images.unsplash.com/photo-1767327142276-5f30981425c6?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "imagen_alt": "Personas cruzan la avenida frente a Alameda Central, en el Centro de Ciudad de México.",
+      "me_gusta": 93
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Concha",
+      "titulo": "En el registro del Medusas entra Lucrecia; salir, no sale",
+      "texto": "La cámara abre el portón a las 3:07. Entran varias personas y luego dejan la puerta vacía hasta que se apagan las luces. Lucrecia no aparece saliendo en ningún cuadro. ¡Y todavía quieren que firme “noche normal”!",
+      "fuente": "Canal privado de Sibelleaks · video de la entrada de servicio",
+      "imagen": "https://images.unsplash.com/photo-1772255919595-8ce4331eed5b?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "imagen_alt": "Personas reunidas frente a la entrada iluminada de un club durante la noche.",
+      "me_gusta": 36
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Vicenta",
+      "titulo": "La ruta a Pantaco desapareció del parte de La Granja",
+      "texto": "El folio marca salida a Pantaco a las 03:11. En la copia pública borraron el destino; en el audio de WAKE se alcanza a oír “La Granja” antes del corte. ¡No me digan que fue una falla de radio! La unidad figura en el patio, pero nadie registró su llegada. Guardé el folio original antes de que lo corrigieran.",
+      "fuente": "Sibelleaks · folio de guardia y audio de WAKE",
+      "imagen": "https://imagenes.excelsior.com.mx/files/og_thumbnail/uploads/2019/02/01/691fbcc6b6d30.jpeg",
+      "imagen_alt": "Vagones y contenedores detenidos dentro del patio ferroviario de la aduana de Pantaco, junto a una nave industrial.",
+      "imagen_credito": "Archivo fotográfico: Excélsior",
+      "imagen_credito_url": "https://www.excelsior.com.mx/nacional/por-bloqueos-a-las-vias-ferreas-aduana-de-pantaco-es-un-zombie/1294029",
+      "me_gusta": 178
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Concha",
+      "titulo": "Pidieron más WAKE después de declarar cero existencias",
+      "texto": "La grabación acaba con una orden de traer otra ampolleta. Inventario marca cero; el papelito manual, salida con las iniciales F. F. Cuando las cosas aparecen por arte de magia, normalmente alguien se las llevó.",
+      "fuente": "Registro de inventario · mensaje de voz del turno nocturno",
+      "imagen": "https://images.unsplash.com/photo-1742137587486-fdef8cdd25bd?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "me_gusta": 64
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Sibella",
+      "titulo": "El registro de Fiorenza anota tres dosis y una arritmia",
+      "texto": "En la transcripción aparecen tres ampolletas y una llamada que menciona arritmia. Después se escucha respirar, pero las respuestas ya no están. Dejé anotado el corte y guardé la copia completa que recibí.",
+      "fuente": "Sibelleaks · copia del registro experimental de la Universidad",
+      "imagen": "https://images.unsplash.com/photo-1758685848587-7bc7487b6e85?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "imagen_alt": "Dos personas con bata revisan tubos de ensayo en un laboratorio.",
+      "me_gusta": 126
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Vicenta",
+      "titulo": "Una puerta a 45 metros bajo Línea 7 quedó fuera del plano",
+      "texto": "El plano acaba antes del túnel. En el margen alguien dejó: “latón, sin número; no tocar después del último tren”. Le tomé foto a la nota y a la hora. Si no existe, ¿por qué le pusieron instrucciones?",
+      "fuente": "Sibelleaks · plano del turno nocturno, reenviado por Telegram",
+      "imagen": "https://images.unsplash.com/photo-1624135859100-256c00183484?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "imagen_alt": "Pasillo de la estación TAPO del Metro de Ciudad de México.",
+      "me_gusta": 143
+    },
+    {
+      "fecha": "2026-10-24",
+      "voz": "Sibella",
+      "titulo": "La puerta de latón no aparece en el plano de Línea 7",
+      "texto": "Revisé la hoja de mantenimiento con cuidado: no marca ninguna entrada en ese tramo. Dos trabajadores encontraron la puerta tibia y oyeron tres golpes. Voy a guardar ambas versiones juntas. ¿Me comparten el folio de obra, por favor?",
+      "fuente": "Telegram · plano de mantenimiento reenviado",
+      "imagen": "https://images.unsplash.com/photo-1667153831573-dc8ef43816b2?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "me_gusta": 52
+    },
+    {
+      "fecha": "2026-10-24",
+      "voz": "Concha",
+      "titulo": "Cerraron el caso de El Calabozo antes de atenderlo",
+      "texto": "El parte dice fuga de gas, pero el folio se cerró siete minutos antes de que entrara la llamada. ¡Y el archivo adjunto ni siquiera abre! A ver quién firmó semejante disparate y por qué creen que voy a conformarme con un comunicado.",
+      "fuente": "Sistema de incidencias · folio descargado antes del cierre",
+      "imagen": "https://images.unsplash.com/photo-1768049994214-5df7d70fc078?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "me_gusta": 77
+    }
+  ]
+}

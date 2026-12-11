@@ -1,0 +1,23 @@
+# Cartuchos PICO-8
+
+Fuentes descargadas desde el panel de creador de itch.io el 10 de diciembre de 2026. El contenido de cada archivo se conserva tal como se descargó; los nombres de archivo se normalizaron solo cuando el nombre original era una cadena de código o contenía caracteres poco portables.
+
+| Proyecto | itch.io | Cartucho |
+| --- | --- | --- |
+| Bauble Buster | [Página](https://omael.itch.io/bauble) | [bauble.p8](bauble-buster/bauble.p8) |
+| BB-8 Droid Runner | [Página](https://omael.itch.io/droidrunner) | [droidrunner.p8](bb8-droid-runner/droidrunner.p8) |
+| FR█GS | [Página](https://omael.itch.io/frgs) | [frgs.p8](frgs/frgs.p8) |
+| Gnome Tower | [Página](https://omael.itch.io/tower) | [tower.p8](gnome-tower/tower.p8) |
+| Hexlands | [Página](https://omael.itch.io/hexlands) | [hexlands.p8](hexlands/hexlands.p8) |
+| Máscara Maldita en el Medusas | [Página](https://omael.itch.io/mmm) | [fight.p8](mascara-maldita/fight.p8), [quartz.p8](mascara-maldita/quartz.p8) |
+| Octagon | [Página](https://omael.itch.io/octgn) | [octgn.p8](octagon/octgn.p8) |
+| PacMaze | [Página](https://omael.itch.io/pacmaze) | [pacmaze.p8](pacmaze/pacmaze.p8) |
+| Paint 'em | [Página](https://omael.itch.io/paintem) | [paintem.p8](paint-em/paintem.p8) |
+| Sarlacc | [Página](https://omael.itch.io/sarlacc) | [sarlacc.p8](sarlacc/sarlacc.p8) |
+| Squid! Escape! Fight! | [Página](https://omael.itch.io/squid) | [squid.p8](squid-escape-fight/squid.p8) |
+| TIE Fighter vs. Asteroids | [Página](https://omael.itch.io/tiefighter) | [tie_fighter_vs_asteroids.p8](tie-fighter-vs-asteroids/tie_fighter_vs_asteroids.p8) |
+| Vampire | [Página](https://omael.itch.io/vampire) | [vampire.p8](vampire/vampire.p8) |
+| Virus Hunter | [Página](https://omael.itch.io/virus) | [virus.p8](virus-hunter/virus.p8) |
+| Z64 | [Página](https://omael.itch.io/z) | [z.p8](z64/z.p8) |
+
+El cartucho de BB-8 estaba subido en itch.io como archivo de tipo **Source code** con un nombre formado por texto de código y sin extensión; aquí se llama `droidrunner.p8`. El archivo de FR█GS se llamaba `fr€gs.p8`; aquí se llama `frgs.p8` para facilitar su uso en distintos sistemas.

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "estado": "al aire · señales de la semana",
+  "origen": "Meta-Veneno",
+  "signos": [
+    {
+      "signo": "Aries",
+      "simbolo": "♈",
+      "periodo": "21 mar – 19 abr",
+      "voz": "Sibella",
+      "texto": "Bájale dos rayitas, criatura. A esa hora ni los taxis quieren hacerte el favor."
+    },
+    {
+      "signo": "Tauro",
+      "simbolo": "♉",
+      "periodo": "20 abr – 20 may",
+      "voz": "Concha",
+      "texto": "Guarda el dinero y no le prestes a quien ya te debe. La flor para tu madre sí llévasela; la deuda, ni la menciones."
+    },
+    {
+      "signo": "Géminis",
+      "simbolo": "♊",
+      "periodo": "21 may – 20 jun",
+      "voz": "Vicenta",
+      "texto": "Hoy te van a contar dos versiones de la misma historia. Apúntalas por separado y fíjate quién cambia primero la hora."
+    },
+    {
+      "signo": "Cáncer",
+      "simbolo": "♋",
+      "periodo": "21 jun – 22 jul",
+      "voz": "Sibella",
+      "texto": "Te van a buscar para pedirte perdón y luego un favor. Escucha lo primero; al segundo, dile que no."
+    },
+    {
+      "signo": "Leo",
+      "simbolo": "♌",
+      "periodo": "23 jul – 22 ago",
+      "voz": "Concha",
+      "texto": "No pagues la cuenta de toda la mesa por quedar bien. Quien te quiera, que invite algo."
+    },
+    {
+      "signo": "Virgo",
+      "simbolo": "♍",
+      "periodo": "23 ago – 22 sep",
+      "voz": "Vicenta",
+      "texto": "Ordena tus llaves antes de salir. Una puerta que no reconoces no se abre, aunque te llamen por tu nombre."
+    },
+    {
+      "signo": "Libra",
+      "simbolo": "♎",
+      "periodo": "23 sep – 22 oct",
+      "voz": "Sibella",
+      "texto": "Te van a pedir que no tomes partido. Toma nota de quién lo pidió y a quién protege."
+    },
+    {
+      "signo": "Escorpio",
+      "simbolo": "♏",
+      "periodo": "23 oct – 21 nov",
+      "voz": "Concha",
+      "texto": "El secreto no es gratis y el chisme tampoco. No cargues con problemas ajenos sin saber quién va a pagar el recibo."
+    },
+    {
+      "signo": "Sagitario",
+      "simbolo": "♐",
+      "periodo": "22 nov – 21 dic",
+      "voz": "Vicenta",
+      "texto": "Antes de salir, avisa a dónde vas y apunta la ruta. Si el camino cambia solo, vuelve por donde haya luz."
+    },
+    {
+      "signo": "Capricornio",
+      "simbolo": "♑",
+      "periodo": "22 dic – 19 ene",
+      "voz": "Concha",
+      "texto": "Haz las cuentas antes de prestar un peso. La noche no fía y luego todos se hacen los desentendidos."
+    },
+    {
+      "signo": "Acuario",
+      "simbolo": "♒",
+      "periodo": "20 ene – 18 feb",
+      "voz": "Sibella",
+      "texto": "No reenvíes ese audio hasta saber quién lo grabó. La gente inventa cada cosa cuando le conviene asustar al barrio."
+    },
+    {
+      "signo": "Piscis",
+      "simbolo": "♓",
+      "periodo": "19 feb – 20 mar",
+      "voz": "Vicenta",
+      "texto": "Si te llaman desde tu propio número, no contestes. Guarda la captura y comprueba después que el registro siga igual."
+    }
+  ]
+}

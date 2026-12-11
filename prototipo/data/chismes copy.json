@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "estado": "al aire",
+  "publicaciones": [
+    {
+      "fecha": "2026-10-25",
+      "voz": "Vicenta",
+      "titulo": "El reloj del Callejón perdió siete minutos. Qué casualidad.",
+      "texto": "El reloj del Callejón se detuvo a las 03:07. La vecina del cuarto lo vio; el velador declaró que no escuchó nada. Anoté ambas versiones y la diferencia exacta de siete minutos. ¿Quién guarda el registro del edificio?",
+      "fuente": "Radio Pasillo · audio de WhatsApp reenviado por la vecina del 4.º",
+      "imagen": "https://images.unsplash.com/photo-1759299613796-7dcadce51750?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "imagen_alt": "Personas cruzan una calle mojada de Ciudad de México por la noche.",
+      "me_gusta": 24
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Concha",
+      "titulo": "La grabación de Fiorenza vuelve a abrir una incidencia",
+      "texto": "El audio empieza con la prueba de WAKE y termina con la orden de retirar una cabeza de La Alameda. Entre una cosa y otra, el sistema marcó la incidencia como resuelta antes de que acabara la grabación. Muy eficiente el expediente: resolvió hasta lo que todavía no había oído.",
+      "fuente": "Radio Pasillo · transcripción del registro de laboratorio",
+      "imagen": "https://images.unsplash.com/photo-1614935151651-0bea6508db6b?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "imagen_alt": "Una investigadora usa una pipeta para llenar tubos de ensayo en el laboratorio.",
+      "me_gusta": 112
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Sibella",
+      "titulo": "El taxista vio al enmascarado salir del Karmann violeta",
+      "texto": "A las 3:07 bajó un hombre con máscara frente al Medusas. Después el coche arrancó con la reja abierta y en la siguiente toma ya no había nadie al volante. ¿Quién dejó la puerta así? Y que no me manden la cuenta del cerrajero a mí.",
+      "fuente": "Radio Pasillo · nota de voz de un taxista junto a Insurgentes Sur",
+      "imagen": "https://images.unsplash.com/photo-1776891483774-c771d088da16?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "imagen_alt": "Un taxi cruza una calle urbana iluminada por neón durante la noche.",
+      "me_gusta": 61
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Vicenta",
+      "titulo": "El Calabozo reportó gas; el video sacó un tigre",
+      "texto": "La primera llamada fue por una fuga. En el video cruza una cola rayada y alguien baja la cortina desde fuera. Un tigre, claro; el gas debía de tener rayas también. ¿Quién redactó el parte antes de ver la grabación?",
+      "fuente": "Radio Pasillo · audio reenviado desde Insurgentes Sur",
+      "imagen": "https://images.unsplash.com/photo-1730014392438-317437a03007?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "imagen_alt": "Primer plano de un tigre de Bengala en la oscuridad.",
+      "me_gusta": 86
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Sibella",
+      "titulo": "WAKE promete vigilia; la tercera dosis no tiene testigos",
+      "texto": "El registro tiene hora de salida para la ampolleta, pero ninguna firma en recepción. Volví a revisar el turno: el inventario ya estaba en cero cuando pidieron otra. Guardé el audio completo y la hoja, uno junto a la otra, por si falta una página.",
+      "fuente": "Telegram · mensajes del pasillo de la Universidad",
+      "imagen": "https://images.unsplash.com/photo-1751200065687-a126e7c304da?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "me_gusta": 29
+    },
+    {
+      "fecha": "2026-10-25",
+      "voz": "Concha",
+      "titulo": "La cámara grabó dos vueltas del Karmann; falta el conductor",
+      "texto": "Primero alguien se baja junto al Medusas; después el coche vuelve vacío y con el motor encendido. El video sí sirve cuando les conviene. ¿Quién se hace responsable del vehículo? Que venga con las llaves y el folio, no con excusas.",
+      "fuente": "Radio Pasillo · fotogramas compartidos del corredor de Insurgentes",
+      "imagen": "https://images.unsplash.com/photo-1766902352668-d9cdf4992ae1?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "imagen_alt": "Autos esperan junto a un cruce arbolado de Ciudad de México.",
+      "me_gusta": 137
+    },
+    {
+      "fecha": "2026-10-24",
+      "voz": "Sibella",
+      "titulo": "Anoté una vibración y una puerta abierta en la catedral",
+      "texto": "A las 5:42 la puerta lateral seguía abierta. El registro de mantenimiento se creó a las 5:51, pero la primera llamada entró a las 5:39. Guardé las tres horas, por separado. ¿Me comparten el folio donde se autorizó la entrada?",
+      "fuente": "Telegram · hilo del turno de mantenimiento",
+      "imagen": "https://images.unsplash.com/photo-1774714386292-3794be2a4f55?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "me_gusta": 17
+    },
+    {
+      "fecha": "2026-10-24",
+      "voz": "Vicenta",
+      "titulo": "Dos vueltas al Periférico; la segunda, sin chofer",
+      "texto": "La cámara sí tiene las dos vueltas: primero el enmascarado, luego el asiento vacío. El Karmann no traía placas y alguien dejó la reja abierta. ¡A ver quién va a pagar la gasolina y el cerrajero!",
+      "fuente": "TikTok · clip geolocalizado en el Periférico",
+      "imagen": "https://images.unsplash.com/photo-1759299613921-677914c4d956?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "me_gusta": 38
+    },
+    {
+      "fecha": "2026-10-23",
+      "voz": "Concha",
+      "titulo": "En Línea 7 tocaron tres veces y alguien contestó",
+      "texto": "He apuntado lo que dijeron los trabajadores: puerta de latón, detrás del túnel, fuera del plano. Tocaron una vez para comprobar si estaba hueca; contestaron tres. ¿Les parece que pida también una copia del plano anterior?",
+      "fuente": "Grupo vecinal de la Línea 7 · nota de voz reenviada",
+      "imagen": "https://images.unsplash.com/photo-1698669529054-c55672959c31?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "me_gusta": 74
+    }
+  ]
+}

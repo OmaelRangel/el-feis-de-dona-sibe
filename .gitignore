@@ -1,0 +1,17 @@
+/config/config.php
+/prototipo/config.php
+/prototipo/.vscode/
+/config/local.php
+/.env
+/.env.*
+!/.env.example
+**/.vscode/
+node_modules/
+vendor/
+*.zip
+**/.DS_Store
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/backups/*
+!/storage/backups/.gitkeep
+/dist/

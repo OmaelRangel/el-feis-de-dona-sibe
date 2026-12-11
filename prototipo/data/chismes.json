@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "estado": "al aire",
+  "publicaciones": [
+    {
+      "fecha": "2026-12-01",
+      "voz": "Vicenta",
+      "titulo": "¡Tres condenas en Durango por violencia contra dos menores!",
+      "texto": "¡Por fin una sentencia que pone punto y seguido! La Fiscalía confirmó condenas contra tres personas por violencia familiar y privación ilegal de la libertad de dos menores. La denuncia llegó cuando alguien pidió ayuda y avisó al DIF. No voy a repetir detalles de las criaturas: bastante les hicieron. Que quede claro el cierre de hoy: hubo condena; la protección de ese niño y esa niña sigue siendo obligación. ¡Y el folio, completo, para que nadie nos cambie la versión!",
+      "fuentes": [
+        {
+          "nombre": "Meganoticias · 1 dic 2026",
+          "url": "https://www.meganoticias.mx/durango/noticia/dos-niños-fueron-encadenados-sentencian-a-madre-padrastro-y-familiar/793854"
+        }
+      ],
+      "imagen": "https://www.meganoticias.mx/uploads/noticias/madre-y-padrastro-sentenciados-en-durango-793854.jpg",
+      "imagen_alt": "Imagen que acompaña el reporte de Meganoticias sobre la sentencia en Durango.",
+      "me_gusta": 53,
+      "id": "chisme-20261201-sentencian-a-tres-adultos-por-violencia-contra-d",
+      "relevancia": 88,
+      "tema": "actualidad"
+    },
+    {
+      "fecha": "2026-11-20",
+      "voz": "Concha",
+      "titulo": "¡La pregunta del baño incendió las redes y abrió el confesionario!",
+      "texto": "El Universal cuenta que la campaña del IAPA sobre higiene íntima desató confesiones, memes y críticas por el tono. ¡Una pregunta y medio internet salió a declarar! Lo que me brinca es la rapidez con que se llenó el confesionario: publiquen alcance, horarios y quién empujó la conversación. Si fue espontáneo, ahí están las cifras para cerrar el asunto. Si no, que no me vengan con que el algoritmo hizo todo solito.",
+      "fuentes": [
+        {
+          "nombre": "El Universal · 20 nov 2026",
+          "url": "https://www.eluniversal.com.mx/tendencias/campana-sobre-higiene-masculina-enciende-las-redes-el-tema-se-vuelve-viral-entre-confesiones-y-memes/"
+        }
+      ],
+      "imagen": "https://www.eluniversal.com.mx/resizer/v2/G7446YYPAVBAXCVHPSZ7EINHF4.jpg?auth=3dcb367bc93d275e9762ad491f3868f2c80a20d5dafa750e9be2e1b6f576e162&smart=true",
+      "imagen_alt": "Imagen que acompaña la nota de El Universal sobre la campaña de higiene masculina.",
+      "me_gusta": 142,
+      "id": "chisme-20261120-una-campana-sobre-higiene-masculina-prendio-las",
+      "relevancia": 72,
+      "tema": "actualidad"
+    },
+    {
+      "fecha": "2026-11-18",
+      "voz": "Sibella",
+      "titulo": "¡Lanzallamas en el cine durante Rammstein! El video sigue sin sala confirmada",
+      "texto": "The Metal Circus reportó el video de una llamarada durante la proyección de Live in Mexico City; la sala y la autorización del equipo no están confirmadas, y no se reportaron personas heridas. ¡Un lanzallamas en el cine no es efecto especial, es motivo para pedir el parte de seguridad! Hasta que aparezca la ubicación y el registro, lo comprobado es el video y lo demás son preguntas. No me cierren la función con un “seguro era parte del show”.",
+      "fuentes": [
+        {
+          "nombre": "The Metal Circus · 18 nov 2026",
+          "url": "https://www.themetalcircus.com/noticias/rammstein-lanzallamas-cine-live-in-mexico-city/"
+        }
+      ],
+      "imagen": "https://www.themetalcircus.com/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-18-a-las-9.24.08.png",
+      "imagen_alt": "Fotograma del espectador que levantó una llamarada durante la proyección de Rammstein.",
+      "me_gusta": 191,
+      "id": "chisme-20261118-un-espectador-llevo-un-lanzallamas-a-la-funcion",
+      "relevancia": 74,
+      "tema": "actualidad"
+    },
+    {
+      "fecha": "2026-11-17",
+      "voz": "Sibella",
+      "titulo": "¡Lo bañaron en salsa y terminó ante el MP! Vecinos someten a presunto intruso en Iztapalapa",
+      "texto": "Un hombre habría brincado el zaguán de una vivienda de la colonia Progresista, donde una familia guarda utensilios para su negocio de carnitas. POSTA y la cobertura de Imagen Noticias describen que lo descubrieron dentro, lo golpearon y le echaron salsa; después, policías lo detuvieron y lo presentaron ante el Ministerio Público. ¡A ver, vecindad: que lo hayan señalado no vuelve legal la golpiza! Las notas no aclaran por qué entró ni qué alcanzó a llevarse. La carpeta tendrá que separar el presunto intento de robo de la agresión, con nombres, hora y parte médico; el baño de salsa no es sentencia.",
+      "fuentes": [
+        {
+          "nombre": "POSTA · 18 nov 2026",
+          "url": "https://www.posta.com.mx/cdmx/le-dieron-hasta-con-la-salsa-golpean-a-presunto-ladron-que-entro-a-robar-un-negocio-en-iztapalapa/vl2280266"
+        },
+        {
+          "nombre": "Imagen Noticias · 18 nov 2026",
+          "url": "https://www.imagentv.com/programas/imagen-noticias-con-crystal-mendivil/banaron-salsa-golpean-ladron-tras-ser-sorprendido-intentando-robar-dentro-de-casa"
+        },
+        {
+          "nombre": "Milenio · seguimiento",
+          "url": "https://www.milenio.com/policia/dan-golpiza-a-ladron-y-lo-banan-con-salsa-en-iztapalapa-cdmx"
+        }
+      ],
+      "imagen": "https://imagenes.imagentv.com/files/main_image_375_249/uploads/2026/11/18/6afe0af84cf8a.jpeg",
+      "imagen_alt": "Fotograma de la cobertura de Imagen Noticias sobre el hombre golpeado y bañado en salsa en Iztapalapa.",
+      "imagen_credito": "Imagen Noticias · cobertura del caso",
+      "imagen_credito_url": "https://www.imagentv.com/programas/imagen-noticias-con-crystal-mendivil/banaron-salsa-golpean-ladron-tras-ser-sorprendido-intentando-robar-dentro-de-casa",
+      "me_gusta": 127,
+      "id": "chisme-20261117-golpearon-a-un-presunto-ladron-y-le-echaron-sals",
+      "relevancia": 90,
+      "tema": "actualidad"
+    },
+    {
+      "fecha": "2026-10-20",
+      "voz": "Concha",
+      "titulo": "¡83 fiestas clandestinas canceladas en CDMX! ¿Qué contó el operativo y qué dejó fuera?",
+      "texto": "Reforma contó 83 fiestas canceladas en operativos de enero a octubre de 2026. ¡Ochenta y tres, vecindad! La cifra suena redondita, pero solo cuenta lo que detectaron y cancelaron; no todas las fiestas de la capital. Quiero fechas, colonias y actas para cada operativo. Si tienen la lista, publíquenla. Si no, que nadie venda el número como mapa completo de la noche chilanga.",
+      "fuentes": [
+        {
+          "nombre": "Reforma · 20 oct 2026",
+          "url": "https://www.reforma.com/detecta-cdmx-83-fiestas-clandestinas-en-2026/ar3297993"
+        }
+      ],
+      "imagen": "https://blob.posta.com.mx/images/2026/10/20/fiestas-clandestinas-en-cdmx-donde-denunciar-y-que-hacer-70a3a3bf-focus-0-0-1479-828.webp",
+      "imagen_alt": "Imagen de autoridades de CDMX que acompaña información sobre fiestas clandestinas.",
+      "imagen_credito": "POSTA · imagen de contexto",
+      "imagen_credito_url": "https://www.posta.com.mx/cdmx/fiestas-clandestinas-en-cdmx-donde-denunciar-y-que-hacer/vl2268915",
+      "me_gusta": 87,
+      "id": "chisme-20261020-cdmx-reporto-83-fiestas-clandestinas-canceladas",
+      "relevancia": 86,
+      "tema": "actualidad"
+    },
+    {
+      "fecha": "2026-09-18",
+      "voz": "Vicenta",
+      "titulo": "¡Tras 541 días, devuelven a la familia de doña Carlota la casa de Chalco!",
+      "texto": "El 24 de septiembre, tras más de 500 días, un juez ordenó devolver a Mariana Santana Alfaro la casa de Candelaria Tlapala, en Chalco. La familia encontró humedad, polvo y muebles deteriorados al entrar. ¡Eso resolvió el juez: restituyó el inmueble! El proceso penal por el enfrentamiento del 1 de abril de 2025, donde murieron dos personas y un menor resultó herido, va por cuerda separada. No confundan entrega de llaves con sentencia penal; cada expediente con su fecha y su firma.",
+      "fuentes": [
+        {
+          "nombre": "UnoTV · devolución y estado de la vivienda · 24 sep 2026",
+          "url": "https://www.unotv.com/estados/estado-de-mexico/en-vivo-devuelven-casa-a-dona-carlota-la-mujer-que-se-enfrento-a-invasores-en-chalco/"
+        },
+        {
+          "nombre": "Grupo Animal / Animal Político · resolución de restitución",
+          "url": "https://grupoanimal.mx/estados/dona-carlota-casa-invasion-juez-devuelve"
+        }
+      ],
+      "imagen": "https://storage.googleapis.com/bucket-ga/uploads/2026/09/Juez-devuelve-casa-a-dona-Carlota-en-Chalco-tras-disputa-por-invasion.webp",
+      "imagen_alt": "La vivienda de Chalco recuperada por la familia de doña Carlota después de más de 500 días.",
+      "me_gusta": 114,
+      "id": "chisme-20260918-un-juez-reconocio-la-propiedad-de-la-hija-de-don",
+      "relevancia": 82,
+      "tema": "actualidad"
+    },
+    {
+      "fecha": "2026-04-21",
+      "voz": "Vicenta",
+      "titulo": "¡Ataque en la Pirámide de la Luna! Muere una turista y hay 13 heridos",
+      "texto": "CNN y BBC reportaron que el ataque del 20 de abril en la Pirámide de la Luna dejó una turista canadiense muerta, 13 personas heridas y al agresor muerto. La zona quedó resguardada y la investigación continúa. ¡No me conviertan una tragedia en postal ni llenen con rumores lo que falta por confirmar! La secuencia publicada está en las fuentes; el motivo, hasta que lo documenten las autoridades. Así se informa: con datos, no con estampitas.",
+      "fuentes": [
+        {
+          "nombre": "CNN en Español · 21 abr 2026",
+          "url": "https://cnnespanol.cnn.com/2026/04/21/mexico/teotihuacan-tiroteo-que-paso-ataque-trax"
+        },
+        {
+          "nombre": "BBC Mundo · 21 abr 2026",
+          "url": "https://www.bbc.com/mundo/articles/cqj8x5488pwo"
+        }
+      ],
+      "imagen": "https://images.euronews.com/articles/stories/09/72/92/27/1920x1080_cmsv2_ec0fac2f-e88c-5189-8e82-db264db16c74-9729227.jpg",
+      "imagen_alt": "Equipos de emergencia y seguridad trabajan en la Pirámide de la Luna tras el tiroteo en Teotihuacán.",
+      "imagen_credito": "Euronews · cobertura del ataque en Teotihuacán",
+      "imagen_credito_url": "https://es.euronews.com/2026/04/20/al-menos-dos-muertos-en-la-piramide-de-la-luna-de-teotihuacan-en-cdmx",
+      "me_gusta": 211,
+      "id": "chisme-20260421-el-tiroteo-de-teotihuacan-dejo-una-turista-muert",
+      "relevancia": 92,
+      "tema": "actualidad"
+    },
+    {
+      "fecha": "2025-12-15",
+      "voz": "Concha",
+      "titulo": "¡Rompieron el acuerdo y acabaron jalándose el pelo en la tribuna!",
+      "texto": "La Jornada documenta el jaloneo en tribuna y El Universal reconstruye el desacuerdo por una reserva de Morena sobre el órgano de transparencia. La sesión se suspendió y luego se reanudó. ¡Se rompió el acuerdo y acabaron jalándose del pelo frente a todos! Hasta ahí lo confirmado por las notas y el video; cada bancada todavía debe explicar su versión en el acta. Que publiquen el documento completo y se acaba el teléfono descompuesto.",
+      "fuentes": [
+        {
+          "nombre": "La Jornada · 15 dic 2025",
+          "url": "https://www.jornada.com.mx/noticia/2025/12/15/capital/diputadas-del-pan-y-de-morena-se-agreden-fisicamente-en-el-congreso-por-dictamen-referente-a-infocdmx"
+        },
+        {
+          "nombre": "El Universal · 15 dic 2025",
+          "url": "https://www.eluniversal.com.mx/metropoli/asi-comenzo-la-pelea-en-el-congreso-una-reserva-de-morena-rompio-el-acuerdo-y-estallo-el-zafarrancho-entre-diputadas/"
+        },
+        {
+          "nombre": "Sopitas · 15 dic 2025",
+          "url": "https://www.sopitas.com/noticias/ellas-son-las-4-diputadas-cdmx-golpes-video/"
+        }
+      ],
+      "imagen": "https://s.yimg.com/os/es/eluniversal.com.mx/12af7933796f087ac1b13819e303e377",
+      "imagen_alt": "Diputadas del PAN y Morena se jalan del cabello durante el zafarrancho en el Congreso de Ciudad de México.",
+      "me_gusta": 94,
+      "id": "chisme-20251215-una-sesion-del-congreso-de-cdmx-termino-en-golpe",
+      "relevancia": 80,
+      "tema": "actualidad",
+      "imagen_credito": "El Universal · cobertura del zafarrancho",
+      "imagen_credito_url": "https://www.eluniversal.com.mx/metropoli/asi-comenzo-la-pelea-en-el-congreso-una-reserva-de-morena-rompio-el-acuerdo-y-estallo-el-zafarrancho-entre-diputadas/"
+    },
+    {
+      "fecha": "2025-11-28",
+      "voz": "Vicenta",
+      "titulo": "¡Perrito recorre 11 kilómetros por la Línea 2! Cortaron corriente para rescatarlo",
+      "texto": "El perro entró por Chabacano y llegó hasta Cuatro Caminos; el personal del Metro cortó la corriente, lo rescató después de más de dos horas y lo llevó al Centro de Transferencia Canina. ¡Once kilómetros bajo tierra y una ciudad entera siguiendo el rescate! El reporte dice que pudo caer a las vías. Ahora quiero saber por dónde entró: accesos, comida, refugio, drenaje. Si hay más recorridos, hagan la bitácora. No me digan que fue una visita guiada.",
+      "fuentes": [
+        {
+          "nombre": "Infobae · 28 nov 2025",
+          "url": "https://www.infobae.com/mexico/2025/11/28/rescate-de-perrito-en-vias-desata-atrasos-en-linea-2-del-metro-cdmx-recorrio-11-kilometros/"
+        }
+      ],
+      "imagen": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/72K5ROJJV5DGXE5VFSULPKPTTU.jpg",
+      "imagen_alt": "Personal del Metro de la Ciudad de México rescata al perro al final de su recorrido por la Línea 2.",
+      "me_gusta": 176,
+      "imagen_credito": "Metro CDMX / Infobae",
+      "imagen_credito_url": "https://www.infobae.com/mexico/2025/11/28/rescate-de-perrito-en-vias-desata-atrasos-en-linea-2-del-metro-cdmx-recorrio-11-kilometros/",
+      "id": "chisme-20251128-un-perrito-recorrio-11-kilometros-por-las-vias-d",
+      "relevancia": 98,
+      "tema": "animal",
+      "orden_fauna": 2
+    },
+    {
+      "fecha": "2025-09-22",
+      "voz": "Concha",
+      "titulo": "¡De Veracruz a Marte con aroma a café! La nave existe en la tribuna, no en planos",
+      "texto": "La Jornada registró que la diputada Victoria Gutiérrez habló de una nave para llevar café veracruzano a Marte durante una discusión sobre apoyo a cafeticultores. ¡Café con destino interplanetario desde la tribuna! La nota confirma la declaración, no la existencia de una nave. Si hay proyecto, que aparezcan presupuesto, plano y folio; si no, dejamos asentado que fue una frase en el Congreso. Una cosa es el discurso y otra despegar.",
+      "fuentes": [
+        {
+          "nombre": "La Jornada · 22 sep 2025",
+          "url": "https://www.jornada.com.mx/2025/09/22/estados/030n3est"
+        }
+      ],
+      "imagen": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&h=1200&q=85",
+      "imagen_alt": "La Tierra desde el espacio; imagen ilustrativa para una declaración sobre viajar a Marte.",
+      "imagen_credito": "Imagen ilustrativa · Unsplash",
+      "me_gusta": 73,
+      "id": "chisme-20250922-una-diputada-dijo-que-veracruz-construyo-una-nav",
+      "relevancia": 70,
+      "tema": "actualidad"
+    },
+    {
+      "fecha": "2025-04-01",
+      "voz": "Sibella",
+      "titulo": "¡Arde una casa en Chihuahua tras un susto con fantasmas! Bomberos llegan al lugar",
+      "texto": "La Parada Digital reportó un incendio en una vivienda de la colonia Villa, Chihuahua; sus habitantes relacionaron el susto con una aparición fantasmal. Bomberos y policías acudieron y no se reportaron lesionados. ¡La casa sí ardió; el fantasma no dejó dictamen! Si la causa no está en el peritaje, no la inventamos. Que publiquen el parte de bomberos, la hora del primer aviso y la revisión eléctrica. A oscuras cualquiera le echa la culpa al muerto.",
+      "fuentes": [
+        {
+          "nombre": "La Parada Digital · 1 abr 2025",
+          "url": "https://laparadadigital.com/video-se-asustan-cricosos-por-fantasmas-y-prenden-fuego/"
+        }
+      ],
+      "imagen": "https://laparadadigital.com/wp-content/uploads/2025/04/Captura-de-pantalla-2025-04-01-083621.jpg",
+      "imagen_alt": "Captura que acompaña el reporte del incendio en la colonia Villa, Chihuahua.",
+      "me_gusta": 81,
+      "id": "chisme-20250401-una-casa-ardio-en-chihuahua-despues-de-que-sus-h",
+      "relevancia": 78,
+      "tema": "actualidad"
+    },
+    {
+      "fecha": "2024-09-23",
+      "voz": "Sibella",
+      "titulo": "¡Dos cocodrilos en estaciones del Metro! Sibella pregunta qué los atrae al túnel",
+      "texto": "Entre el 21 y el 22 de septiembre aparecieron dos crías: una en Río de los Remedios, Línea B, y otra en canaletas de Balderas, Línea 1. La Brigada de Vigilancia Animal las resguardó y Profepa informó el destino de una. ¡Dos hallazgos, dos estaciones! ¿Qué las atrae: agua, drenaje, calor o abandono? Que Metro y autoridades publiquen entradas, horas y origen probable. Con expediente se cierra; con silencio, el pasillo arma la teoría.",
+      "fuentes": [
+        {
+          "nombre": "Once Noticias · rescate en Línea B",
+          "url": "https://oncenoticias.digital/valle-de-mexico/autoridades-rescatan-a-cocodrilo-en-la-linea-b-del-metro/393854/"
+        },
+        {
+          "nombre": "Profepa · destino del ejemplar",
+          "url": "https://www.gob.mx/profepa/prensa/determinan-destino-de-la-cria-de-cocodrilo-hallada-en-el-metro"
+        },
+        {
+          "nombre": "Buzos · reporta los dos rescates",
+          "url": "https://buzos.com.mx/noticia/cocodrilos-en-el-metro-autoridades-rescatan-a-los-reptiles"
+        }
+      ],
+      "imagen": "https://static-live.nmas.com.mx/nmas-news/styles/corte_16_9/cloud-storage/2024-09/cocodrilos-metro-balderas-1.jpg?h=920929c4&itok=IOfZnEQM",
+      "imagen_alt": "Personal de seguridad sostiene una cría de cocodrilo rescatada en la estación Balderas.",
+      "me_gusta": 205,
+      "imagen_credito": "N+ · imagen del rescate en Balderas",
+      "imagen_credito_url": "https://www.nmas.com.mx/ciudad-de-mexico/encuentran-2-cocodrilos-bebes-paseando-en-el-metro-de-la-cdmx/",
+      "id": "chisme-20240923-dos-crias-de-cocodrilo-aparecieron-en-estaciones",
+      "relevancia": 100,
+      "tema": "animal",
+      "orden_fauna": 2
+    },
+    {
+      "fecha": "2024-04-25",
+      "voz": "Sibella",
+      "titulo": "¡Un cuervo al Metro sin jaula! La PBI escoltó a dos jóvenes por la Línea 8",
+      "texto": "La SSC difundió imágenes de dos jóvenes que entraron a Bellas Artes con un cuervo; N+ reportó que la PBI los acompañó hasta Constitución de 1917 y luego tomaron taxi. El ave iba presuntamente entrenada. ¡Si tenía quien la entrenara, también tenía quien la trasladara! ¿Por qué subirla suelta y quién autorizó el recorrido? Otra criatura en el Metro, otra ruta sin explicar. Que la autoridad publique la bitácora y no me cierre el caso con un “ya se fue”.",
+      "fuentes": [
+        {
+          "nombre": "N+ · 25 abr 2024",
+          "url": "https://www.nmas.com.mx/ciudad-de-mexico/jovenes-meten-cuervo-estacion-bellas-artes-metro-cdmx-estaba-sin-jaula/"
+        }
+      ],
+      "imagen": "https://static-live.nmas.com.mx/nmas-news/styles/corte_16_9/cloud-storage/2024-04/jovenes-ingresan-con-cuervo-al-metro-de-cdmx.jpg?h=920929c4&itok=h_-gA60p",
+      "imagen_alt": "Un policía traslada con guante de cetrería al cuervo que llegó a Bellas Artes.",
+      "me_gusta": 162,
+      "id": "chisme-20240425-dos-jovenes-viajaron-en-el-metro-con-un-cuervo-s",
+      "relevancia": 94,
+      "tema": "animal",
+      "orden_fauna": 2
+    },
+    {
+      "fecha": "2024-01-10",
+      "voz": "Concha",
+      "titulo": "¡Un cacomixtle en las vías del Metro y otro en la SSC! Cuauhtémoc ya tiene expediente",
+      "texto": "El 10 de enero de 2024, el Metro encontró un cacomixtle en las vías de la estación Cuauhtémoc, Línea 1, entonces cerrada por obras; Proceso reconstruye ese rescate. Después, la SSC informó de otro ejemplar, distinto, que apareció en sus instalaciones en la misma alcaldía y necesitó atención veterinaria. ¡Dos animales, dos hallazgos: no me los junten en una sola jaula! ¿Qué los lleva a las vías: accesos, calor o corredores? Que publiquen rutas y condiciones, porque el expediente no se completa con puro rumor.",
+      "fuentes": [
+        {
+          "nombre": "Proceso · rescate en Metro Cuauhtémoc",
+          "url": "https://www.proceso.com.mx/nacional/cdmx/2024/1/10/rescatan-un-cacomixtle-de-la-estacion-cuauhtemoc-del-metro-320719.html"
+        },
+        {
+          "nombre": "SSC CDMX · otro ejemplar resguardado",
+          "url": "https://www.ssc.cdmx.gob.mx/comunicacion/nota/2736-oficiales-de-la-ssc-resguardaron-un-cacomixtle-que-se-encontraba-en-las-instalaciones-de-la-ssc-en-la-alcaldia-cuauhtemoc"
+        },
+        {
+          "nombre": "UnoTV · rescate en Línea 1",
+          "url": "https://www.unotv.com/estados/ciudad-de-mexico/rescatan-a-cacomixtle-encontrado-en-metro-de-cdmx/"
+        }
+      ],
+      "imagen": "https://cdn.unotv.com/images/2024/01/cacomixtle-rescate-metro-cdmx-175224-1024x576.jpg",
+      "imagen_alt": "Cacomixtle rescatado en la estación Cuauhtémoc de la Línea 1 del Metro, durante obras de rehabilitación.",
+      "me_gusta": 149,
+      "id": "chisme-20240110-un-cacomixtle-caminaba-por-las-vias-del-metro-cu",
+      "relevancia": 96,
+      "tema": "animal",
+      "orden_fauna": 2,
+      "imagen_credito": "UnoTV · rescate en Metro Cuauhtémoc",
+      "imagen_credito_url": "https://www.unotv.com/estados/ciudad-de-mexico/rescatan-a-cacomixtle-encontrado-en-metro-de-cdmx/"
+    },
+    {
+      "fecha": "2022-07-24",
+      "voz": "Sibella",
+      "titulo": "¡Tigre de Bengala se mete a una taquería! El dueño no aparece en el primer reporte",
+      "texto": "En Mixquiahuala, Hidalgo, un tigre de Bengala salió a la calle y se metió a una taquería. El Financiero reportó que no mostró conducta agresiva y que el municipio avisó a las autoridades; en ese primer reporte no aparecía el dueño. ¡Un tigre no se extravía como una bolsa del mandado! ¿Quién lo tenía, por dónde salió y quién respondió por el traslado? Quiero los permisos y la bitácora. La taquería ya tuvo cliente que no pidió salsa; ahora falta el expediente.",
+      "fuentes": [
+        {
+          "nombre": "El Financiero · 24 jul 2022",
+          "url": "https://www.elfinanciero.com.mx/estados/2022/07/24/con-verdura-y-salsa-tigre-de-bengala-se-mete-a-taqueria-en-hidalgo/"
+        }
+      ],
+      "imagen": "https://www.informador.mx/__export/1658619566235/sites/elinformador/img/2022/07/23/tigre_crop1658619537887.jpg_423682103.jpg",
+      "imagen_alt": "Un tigre de Bengala sujeto por un hombre dentro de una taquería de Mixquiahuala, Hidalgo.",
+      "me_gusta": 244,
+      "imagen_credito": "El Informador · imagen del incidente",
+      "imagen_credito_url": "https://www.informador.mx/mexico/Hidalgo-Que-susto-Tigre-se-mete-a-un-local-de-tacos-en-Mixquiahuala-20220723-0084.html",
+      "id": "chisme-20220724-un-tigre-de-bengala-se-metio-a-una-taqueria-en-h",
+      "relevancia": 84,
+      "tema": "animal",
+      "orden_fauna": 1
+    },
+    {
+      "fecha": "2015-11-06",
+      "voz": "Vicenta",
+      "titulo": "¡Elefanta en la autopista! Las notas no cuadran: ¿2008 o 2015?",
+      "texto": "Noroeste fechó su nota el 6 de noviembre de 2015; el video que conserva Público aparece fechado el 24 de septiembre de 2008. Ambos describen una elefanta escapada de un circo y un autobús, pero no coinciden en fechas ni cifras de heridos. ¡Dos archivos parecidos no se vuelven el mismo caso por decreto! Dejo las dos fechas a la vista y pido el documento que las conecte. Hasta que aparezca, son versiones relacionadas, no una ficha cerrada.",
+      "fuentes": [
+        {
+          "nombre": "Noroeste · 6 nov 2015",
+          "url": "https://www.noroeste.com.mx/nacional/escapa-elefante-y-muere-en-la-autopista-mexico-tulancingo-CYNO72567"
+        },
+        {
+          "nombre": "Público · video / archivo fechado 24 sep 2008",
+          "url": "https://www.publico.es/internacional/video-elefante-muere-chocar-autobus.html"
+        }
+      ],
+      "imagen": "https://www.publico.es/files/image_horizontal_mobile/uploads/2024/11/17/673a12514d7ba.jpeg",
+      "imagen_alt": "Imagen que acompaña el video de Público sobre el accidente del elefante.",
+      "me_gusta": 183,
+      "id": "chisme-20151106-una-elefanta-escapo-y-murio-en-la-autopista-mexi",
+      "relevancia": 76,
+      "tema": "animal",
+      "orden_fauna": 2
+    }
+  ]
+}

@@ -1,0 +1,939 @@
+pico-8 cartridge // http://www.pico-8.com
+version 43
+__lua__
+
+-- ms pac maze
+-- 10x10 | pasillos 11px
+-- paredes rosas redondeadas
+
+n=10
+cell=12
+ox=4
+oy=4
+
+wall=14
+pelcolor=6
+blue=12
+
+pac_speed=0.9
+ghost_speed=0.6
+
+-- temporizadores en frames (30 fps)
+-- 10 segundos = 300
+-- 30 segundos = 900
+maze_wait=550
+
+-- 3 segundos despues de revelar los puntos
+ghost_wait=90
+
+-- 2 segundos despues de la explosion
+next_maze_wait=60
+
+dx={0,1,0,-1}
+dy={-1,0,1,0}
+bit={1,2,4,8}
+opp={4,8,1,2}
+
+-- fases:
+-- 0 laberinto
+-- 1 pellets
+-- 2 espera antes de fantasmas
+-- 3 aparicion fantasmas
+-- 4 persecucion
+-- 5 espera nuevo laberinto
+
+function edge()
+ local d=flr(rnd(4))+1
+ local p=flr(rnd(n))
+
+ if d==1 then return p+1,d end
+ if d==2 then return p*n+n,d end
+ if d==3 then return (n-1)*n+p+1,d end
+ return p*n+1,d
+end
+
+function make_maze()
+
+
+ w={}
+ seen={}
+
+ for i=1,n*n do
+  w[i]=15
+  seen[i]=false
+ end
+
+ s,sd=edge()
+
+ stack={s}
+ seen[s]=true
+
+ while #stack>0 do
+  local i=stack[#stack]
+  local x=(i-1)%n
+  local y=flr((i-1)/n)
+  local opts={}
+
+  for d=1,4 do
+   local nx=x+dx[d]
+   local ny=y+dy[d]
+
+   if nx>=0 and nx<n and ny>=0 and ny<n then
+    local j=ny*n+nx+1
+    if not seen[j] then add(opts,d) end
+   end
+  end
+
+  if #opts>0 then
+   local d=opts[flr(rnd(#opts))+1]
+   local nx=x+dx[d]
+   local ny=y+dy[d]
+   local j=ny*n+nx+1
+
+   w[i]-=bit[d]
+   w[j]-=opp[d]
+   seen[j]=true
+   add(stack,j)
+  else
+   deli(stack,#stack)
+  end
+ end
+
+ -- buscar salida mas lejana
+ local q={s}
+ local par={[s]=0}
+ local dep={[s]=0}
+ local head=1
+ local far=s
+ local best=0
+
+ while head<=#q do
+  local i=q[head]
+  head+=1
+
+  local x=(i-1)%n
+  local y=flr((i-1)/n)
+
+  if i!=s and
+   (x==0 or x==n-1 or y==0 or y==n-1) then
+   if dep[i]>best then
+    best=dep[i]
+    far=i
+   end
+  end
+
+  for d=1,4 do
+   if band(w[i],bit[d])==0 then
+    local nx=x+dx[d]
+    local ny=y+dy[d]
+    local j=ny*n+nx+1
+
+    if par[j]==nil then
+     par[j]=i
+     dep[j]=dep[i]+1
+     add(q,j)
+    end
+   end
+  end
+ end
+
+ e=far
+
+ -- direccion de salida
+ local x=(e-1)%n
+ local y=flr((e-1)/n)
+ local opts={}
+
+ if y==0 then add(opts,1) end
+ if x==n-1 then add(opts,2) end
+ if y==n-1 then add(opts,3) end
+ if x==0 then add(opts,4) end
+
+ ed=opts[flr(rnd(#opts))+1]
+
+ -- reconstruir camino
+ path={}
+ local tmp={}
+ local i=e
+
+ while i!=0 do
+  add(tmp,i)
+  i=par[i]
+ end
+
+ for j=#tmp,1,-1 do
+  add(path,tmp[j])
+ end
+end
+
+function generate()
+
+ make_maze()
+
+ px={}
+ py={}
+ pd={}
+
+ local function point(i)
+  local x=(i-1)%n
+  local y=flr((i-1)/n)
+  return ox+cell/2+x*cell,
+         oy+cell/2+y*cell
+ end
+
+ -- entrada exterior
+ local x,y=point(s)
+ add(px,x+dx[sd]*24)
+ add(py,y+dy[sd]*24)
+
+ -- centros del camino
+ for i in all(path) do
+  x,y=point(i)
+  add(px,x)
+  add(py,y)
+ end
+
+ -- salida exterior
+ x,y=point(e)
+ add(px,x+dx[ed]*24)
+ add(py,y+dy[ed]*24)
+
+ -- distancia acumulada
+ pd[1]=0
+
+ for i=2,#px do
+  pd[i]=pd[i-1]+
+   abs(px[i]-px[i-1])+
+   abs(py[i]-py[i-1])
+ end
+
+ total=pd[#pd]
+
+ -- puntos especiales:
+ -- primera pill en pellet 8
+ -- despues frutas cada 16 pellets
+ specials={}
+
+ for j=8,#path-1,16 do
+  local item={
+   pos=pd[j+1],
+   x=px[j+1],
+   y=py[j+1],
+   eaten=false
+  }
+
+  if j==8 then
+   item.kind="pill"
+  else
+   item.kind="fruit"
+   item.sprite=96+flr(rnd(6))
+  end
+
+  add(specials,item)
+ end
+
+ -- fruta final en la ultima celda
+ add(specials,{
+  pos=pd[#px-1],
+  x=px[#px-1],
+  y=py[#py-1],
+  kind="fruit",
+  sprite=96+flr(rnd(6)),
+  eaten=false
+ })
+
+ phase=0
+ pel=0
+ tick=0
+ wait_t=0
+ power=false
+
+ alive={}
+ spawned={}
+ ghosts={}
+
+ particles={}
+ eatfx={t=0}
+ collectfx={t=0}
+
+ eatcount=0
+ shake=0
+ spawn_t=0
+end
+
+-- posicion en cualquier punto del recorrido
+function at(t)
+
+ local k=1
+
+ while k<#pd and pd[k+1]<t do
+  k+=1
+ end
+
+ if k>=#pd then
+  local len=pd[#pd]-pd[#pd-1]
+  local extra=t-pd[#pd]
+
+  return
+   px[#px]+(px[#px]-px[#px-1])/len*extra,
+   py[#py]+(py[#py]-py[#py-1])/len*extra
+ end
+
+ local len=pd[k+1]-pd[k]
+ local f=(t-pd[k])/len
+
+ return px[k]+(px[k+1]-px[k])*f,
+        py[k]+(py[k+1]-py[k])*f
+end
+
+-- direccion:
+-- 1 derecha 2 izquierda
+-- 3 arriba 4 abajo
+function direction(t)
+
+ local k=1
+
+ while k<#pd and pd[k+1]<t do
+  k+=1
+ end
+
+ if k>=#pd then k=#pd-1 end
+
+ local vx=px[k+1]-px[k]
+ local vy=py[k+1]-py[k]
+
+ if abs(vx)>abs(vy) then
+  if vx>0 then return 1 else return 2 end
+ else
+  if vy<0 then return 3 else return 4 end
+ end
+end
+
+function start_game()
+
+ pac=0
+ pacdir=1
+ power=false
+
+ -- objetivos:
+ -- fantasma 4: 4/8
+ -- fantasma 3: 5/8
+ -- fantasma 2: 6/8
+ -- fantasma 1: 7/8
+
+ catch={
+  total*7/8,
+  total*6/8,
+  total*5/8,
+  total*4/8
+ }
+
+ alive={true,true,true,true}
+ spawned={false,false,false,false}
+ ghosts={}
+
+ -- fantasmas empiezan delante
+ for i=1,4 do
+  ghosts[i]=catch[i]*
+   (1-ghost_speed/pac_speed)
+ end
+
+ -- calcular donde pac-man cruza
+ -- el borde real de la pantalla.
+ -- 128 para derecha/abajo
+ -- -1 para izquierda/arriba
+
+ local exit_x=px[#px-1]
+ local exit_y=py[#py-1]
+ local boundary
+
+ if ed==2 then
+  boundary=128
+  finish_dist=pd[#px-1]+abs(boundary-exit_x)
+ elseif ed==4 then
+  boundary=-1
+  finish_dist=pd[#px-1]+abs(boundary-exit_x)
+ elseif ed==3 then
+  boundary=128
+  finish_dist=pd[#px-1]+abs(boundary-exit_y)
+ else
+  boundary=-1
+  finish_dist=pd[#px-1]+abs(boundary-exit_y)
+ end
+
+ spawn_t=0
+ spawn_count=0
+ phase=3
+end
+
+-- particulas radiales
+function burst(x,y,count,speed,color,gravity)
+
+ for j=1,count do
+  local a=rnd(1)
+  local v=speed*(0.5+rnd(0.8))
+
+  add(particles,{
+   x=x,y=y,
+   vx=cos(a)*v,
+   vy=sin(a)*v,
+   t=12+rnd(16),
+   col=color,
+   g=gravity
+  })
+ end
+end
+
+function eat_ghost(i,pos)
+
+ alive[i]=false
+ eatcount+=1
+
+ local x,y=at(pos)
+ local score=200*2^(eatcount-1)
+
+ eatfx={
+  x=x,y=y,t=22,score=score
+ }
+
+ burst(x,y,12,1.5,7,0.025)
+
+ shake=7
+
+ sfx(3)
+end
+
+function collect_special(item)
+
+ item.eaten=true
+
+ collectfx={
+  x=item.x,
+  y=item.y,
+  t=16,
+  kind=item.kind
+ }
+
+ if item.kind=="pill" then
+  power=true
+
+  sfx(1)
+
+  burst(item.x,item.y,14,1.2,7,0.01)
+
+ else
+  sfx(2)
+
+  -- mas particulas al recoger fruta
+  burst(item.x,item.y,14,0.8,8,0)
+  burst(item.x,item.y,5,1.3,7,0)
+ end
+
+ shake=2
+end
+
+function explode_pac()
+
+ pacx,pacy=at(pac)
+
+ -- lluvia radial amarilla
+ burst(pacx,pacy,48,2.4,10,0)
+ burst(pacx,pacy,24,1.4,7,0)
+
+ shake=12
+
+ sfx(6)
+end
+
+function finish_game()
+
+ -- sonido de salida
+ sfx(5)
+
+ -- explotar justo al cruzar el borde
+ explode_pac()
+
+ -- empezar espera para nuevo laberinto
+ phase=5
+ wait_t=0
+end
+
+function _init()
+ generate()
+end
+
+function _update()
+
+ tick+=1
+
+ -- fase 0: mostrar laberinto
+ -- espera 10 segundos o x
+ if phase==0 then
+
+  wait_t+=1
+
+  if btnp(❎) or wait_t>=maze_wait then
+   phase=1
+   wait_t=0
+  end
+
+ -- fase 1: revelar pellets
+ elseif phase==1 then
+
+  pel=min(total,pel+total/24)
+
+  if pel>=total then
+   phase=2
+   wait_t=0
+  end
+
+ -- fase 2: esperar 3 segundos
+ -- o empezar con x
+ elseif phase==2 then
+
+  wait_t+=1
+
+  if btnp(❎) or wait_t>=ghost_wait then
+   start_game()
+  end
+
+ -- fase 3: aparicion de fantasmas
+ elseif phase==3 then
+
+  spawn_t+=1
+
+  local next_ghost=flr((spawn_t-1)/12)+1
+
+  if next_ghost<=4 and
+     not spawned[next_ghost] then
+
+   spawned[next_ghost]=true
+   spawn_count=next_ghost
+
+   sfx(4)
+
+   local x,y=at(ghosts[next_ghost])
+   burst(x,y,10,1,12,0)
+  end
+
+  if spawn_t>=48 then
+   phase=4
+  end
+
+ -- fase 4: persecucion
+ elseif phase==4 then
+
+  pac=min(finish_dist,pac+pac_speed)
+
+  for i=1,4 do
+   if alive[i] then
+    ghosts[i]+=ghost_speed
+   end
+  end
+
+  -- recoger objetos especiales
+  for item in all(specials) do
+   if not item.eaten and
+      pac>=item.pos then
+    collect_special(item)
+   end
+  end
+
+  -- comer fantasmas en orden
+  for i=4,1,-1 do
+   if alive[i] and pac>=catch[i] then
+    eat_ghost(i,catch[i])
+   end
+  end
+
+  pacdir=direction(pac)
+
+  if pac>=finish_dist then
+   finish_game()
+  end
+
+ -- fase 5: esperar nuevo laberinto
+ elseif phase==5 then
+
+  wait_t+=1
+
+  if btnp(❎) or wait_t>=next_maze_wait then
+   generate()
+  end
+ end
+
+ -- actualizar particulas
+ for p in all(particles) do
+  p.x+=p.vx
+  p.y+=p.vy
+  p.vy+=p.g or 0
+  p.t-=1
+
+  if p.t<=0 then
+   del(particles,p)
+  end
+ end
+
+ if eatfx.t>0 then
+  eatfx.t-=1
+ end
+
+ if collectfx.t>0 then
+  collectfx.t-=1
+ end
+
+ shake=max(0,shake-1)
+end
+
+-- paredes redondeadas
+
+-- pared rosa de 3 pixeles
+-- el eje negro se dibuja al final
+function rwall(x1,y1,x2,y2)
+
+ if y1==y2 then
+  -- pared horizontal
+  line(x1,y1-1,x2,y2-1,wall)
+  line(x1,y1,x2,y2,wall)
+  line(x1,y1+1,x2,y2+1,wall)
+ else
+  -- pared vertical
+  line(x1-1,y1,x2-1,y2,wall)
+  line(x1,y1,x2,y2,wall)
+  line(x1+1,y1,x2+1,y2,wall)
+ end
+
+ -- nodos redondeados mas pequeれねos
+ circfill(x1,y1,1,wall)
+ circfill(x2,y2,1,wall)
+
+ -- guardar el eje para dibujarlo despues
+ add(wall_lines,{
+  x1=x1,y1=y1,
+  x2=x2,y2=y2
+ })
+end
+
+function tunnel(i,d)
+
+ local x=(i-1)%n
+ local y=flr((i-1)/n)
+ local cx=ox+cell/2+x*cell
+ local cy=oy+cell/2+y*cell
+
+ if d==1 or d==3 then
+  local a,b=0,oy
+
+  if d==3 then
+   a=oy+n*cell
+   b=127
+  end
+
+  rwall(cx-6,a,cx-6,b)
+  rwall(cx+6,a,cx+6,b)
+
+ else
+  local a,b=0,ox
+
+  if d==2 then
+   a=ox+n*cell
+   b=127
+  end
+
+  rwall(a,cy-6,b,cy-6)
+  rwall(a,cy+6,b,cy+6)
+ end
+end
+
+function draw_maze()
+
+ -- reiniciar lista de paredes
+ wall_lines={}
+
+ for i=1,n*n do
+  local x=(i-1)%n
+  local y=flr((i-1)/n)
+  local px=ox+x*cell
+  local py=oy+y*cell
+
+  for d=1,4 do
+   if band(w[i],bit[d])!=0 then
+
+    local open=(i==s and d==sd)
+    open=open or (i==e and d==ed)
+
+    if not open then
+     if d==1 then
+      rwall(px,py,px+cell,py)
+     elseif d==2 then
+      rwall(px+cell,py,px+cell,py+cell)
+     elseif d==3 then
+      rwall(px,py+cell,px+cell,py+cell)
+     else
+      rwall(px,py,px,py+cell)
+     end
+    end
+   end
+  end
+ end
+
+ tunnel(s,sd)
+ tunnel(e,ed)
+
+ -- segunda pasada:
+ -- linea negra central sobre paredes y nodos
+ for seg in all(wall_lines) do
+  line(seg.x1,seg.y1,seg.x2,seg.y2,0)
+ end
+end
+
+
+function draw_pellets()
+
+ if phase==0 then return end
+
+ -- pellets normales
+ for j=1,#path do
+
+  local i=j+1
+  local pos=pd[i]
+
+  if pos<=pel and j<#path then
+
+   local visible=true
+
+   if phase>=4 and pos<=pac+4 then
+    visible=false
+   end
+
+   if visible then
+    local special=false
+
+    for item in all(specials) do
+     if item.pos==pos then
+      special=true
+     end
+    end
+
+    if not special then
+     circfill(px[i],py[i],1,pelcolor)
+    end
+   end
+  end
+ end
+
+ -- objetos especiales
+ for item in all(specials) do
+
+  if item.pos<=pel and not item.eaten then
+
+   local visible=true
+
+   if phase>=4 and item.pos<=pac+4 then
+    visible=false
+   end
+
+   if visible then
+
+    if item.kind=="pill" then
+     local r=2+flr(tick/8)%2
+     circfill(item.x,item.y,r,7)
+
+    else
+     local frame=(tick+flr(item.pos))%16
+     local bob=0
+
+     if frame<8 then
+      bob=-1
+     end
+
+     spr(item.sprite,
+      flr(item.x)-4,
+      flr(item.y)-4+bob)
+    end
+   end
+  end
+ end
+end
+
+function draw_ghosts()
+
+ for i=1,4 do
+
+  if alive[i] and spawned[i] then
+
+   local x,y=at(ghosts[i])
+   local anim=flr(tick/3+i%2)%2
+   local sprid
+
+   if power then
+    sprid=80
+   else
+    sprid=16+(i-1)*16
+   end
+
+   spr(sprid+anim,
+    flr(x)-4,flr(y)-4)
+  end
+ end
+end
+
+function draw_spawn_effects()
+
+ if phase==3 and spawn_count>0 then
+
+  local i=spawn_count
+  local x,y=at(ghosts[i])
+  local r=2+flr(tick/2)%7
+
+  circ(x,y,r,12)
+  circ(x,y,max(1,r-2),7)
+ end
+end
+
+function draw_pac()
+
+ local anim=flr(tick/3)%2
+ local sprid=(pacdir-1)*2
+
+ if phase==4 then
+  spr(sprid+anim,
+   flr(pacx)-4,flr(pacy)-4)
+ end
+end
+
+function draw_effects()
+
+ -- explosion al comer fantasma
+ if eatfx and eatfx.t>0 then
+
+  local r=22-eatfx.t
+
+  circ(eatfx.x,eatfx.y,r,7)
+  circ(eatfx.x,eatfx.y,max(1,r-3),10)
+
+  print(eatfx.score,
+   eatfx.x-7,eatfx.y-13,7)
+ end
+
+ -- efecto de recoger objetos
+ if collectfx and collectfx.t>0 then
+
+  local r=16-collectfx.t
+
+  if collectfx.kind=="pill" then
+   circ(collectfx.x,collectfx.y,r,7)
+   circ(collectfx.x,collectfx.y,max(1,r-3),10)
+  else
+   -- destello discreto de fruta
+   if collectfx.t%4<2 then
+    pset(collectfx.x,collectfx.y-2,7)
+    pset(collectfx.x-2,collectfx.y,7)
+    pset(collectfx.x+2,collectfx.y,7)
+   end
+  end
+ end
+
+ -- particulas
+ for p in all(particles) do
+  pset(p.x,p.y,p.col or 7)
+ end
+end
+
+function _draw()
+
+ cls(0)
+
+ if shake>0 then
+  camera(flr(rnd(3))-1,flr(rnd(3))-1)
+ end
+
+ draw_maze()
+ draw_pellets()
+
+ if phase>=3 and phase<=4 then
+  draw_ghosts()
+  draw_spawn_effects()
+ end
+
+ if phase==4 then
+  pacx,pacy=at(pac)
+  draw_pac()
+ end
+
+ draw_effects()
+
+ camera()
+end
+
+__gfx__
+00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000aaa00000aaa00000aaa00000aaa0000000000000aaa00000aaa00000aaa000000000000000000000000000000000000000000000000000000000000000000
+00aaaaa000aaaaa000aaaaa000aaaaa000a000a000aaaaa000aaaaa000aaaaa00000000000000000000000000000000000000000000000000000000000000000
+0aaaa0000aaaaaaa0000aaaa0aaaaaaa0aa000aa0aaaaaaa0aaaaaaa0aaaaaaa0000000000000000000000000000000000000000000000000000000000000000
+0aaa00000aaaaaaa00000aaa0aaaaaaa0aaa0aaa0aaaaaaa0aaa0aaa0aaaaaaa0000000000000000000000000000000000000000000000000000000000000000
+0aaaa0000aaaaaaa0000aaaa0aaaaaaa0aaaaaaa0aaaaaaa0aa000aa0aaaaaaa0000000000000000000000000000000000000000000000000000000000000000
+00aaaaa000aaaaa000aaaaa000aaaaa000aaaaa000aaaaa000a000a000aaaaa00000000000000000000000000000000000000000000000000000000000000000
+000aaa00000aaa00000aaa00000aaa00000aaa00000aaa0000000000000aaa000000000000000000000000000000000000000000000000000000000000000000
+00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00000000008880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00888000088888000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+08888800087878000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+08787800082828000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+08282800088888000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+88888880088888000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+88888880088888000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0000000000ddd0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00ddd0000ddddd000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0ddddd000d7d7d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0d7d7d000d5d5d000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0d5d5d000ddddd000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+ddddddd00ddddd000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+ddddddd00ddddd000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00000000009990000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00999000099999000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+09999900097979000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+09797900094949000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+09494900099999000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+99999990099999000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+99999990099999000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0000000000bbb0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00bbb0000bbbbb000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0bbbbb000b7b7b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0b7b7b000b3b3b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0b3b3b000bbbbb000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+bbbbbbb00bbbbb000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+bbbbbbb00bbbbb000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0000000000ccc0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00ccc0000ccccc000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0ccccc000c7c7c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0c7c7c000ccccc000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0ccccc000c7c7c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+c7c7c7c007c7c7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+cc7c7cc00ccccc000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0005000000000040000f000000000400000b30000000b03000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00db3d0000a3b400007ff000000aa00000b3bb000000030000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0dc3dcd00a3a33000eff7f000a9afa00008b00b000d2b00000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0dcccd5003ba3b00befffe000faa9400088880000d2d200000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00ccd50003a3b3000befeeb009af40000a89400002d2d00000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0001100000333000002bbb000054400000a40000012d100000000000000000000000000000000000000000000000000000000000000000000000000000000000
+00000000000000000000000000000000000000000011000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+__map__
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+0101010101010101010101010101010101010101010101010101010101010101010101010101010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000

@@ -1,0 +1,61 @@
+/* Ciudad Monstruo: expediente nocturno, tinta roja y cinta amarilla. */
+:root {
+  --cm-night:#0b0b10;
+  --cm-panel:#15111b;
+  --cm-panel-light:#211927;
+  --cm-ink:#f2ead5;
+  --cm-red:#b83d4a;
+  --cm-yellow:#f0c84b;
+}
+
+html,body {
+  color:var(--cm-ink)!important;
+  background:var(--cm-night)!important;
+  font-family:Lato,Arial,sans-serif!important;
+}
+#wrapper,#page,.game_page { max-width:1080px; box-sizing:border-box; }
+h1,h2,h3,.game_title,.title {
+  color:var(--cm-ink)!important;
+  font-family:"Courier New",monospace!important;
+  font-weight:900!important;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+}
+.game_title,h1 {
+  padding:10px 12px;
+  border-left:4px solid var(--cm-red)!important;
+  background:var(--cm-panel)!important;
+}
+.formatted_description,.game_info_panel,.game_info_panel_widget,
+.game_comments,.game_devlog {
+  color:var(--cm-ink)!important;
+  background:var(--cm-panel)!important;
+  border:1px solid #4b3541!important;
+  border-top:3px solid var(--cm-red)!important;
+  border-radius:0!important;
+  box-shadow:0 8px 20px #0008!important;
+}
+.formatted_description { padding:18px!important; line-height:1.7!important; }
+.formatted_description h2,.formatted_description h3 { color:var(--cm-yellow)!important; }
+a { color:var(--cm-yellow)!important; }
+a[href$="/purchase"],a[href*="/purchase?"] {
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-height:44px;
+  padding:10px 16px!important;
+  color:#21191a!important;
+  background:var(--cm-yellow)!important;
+  border:3px solid #21191a!important;
+  border-radius:0!important;
+  box-shadow:4px 4px 0 var(--cm-red)!important;
+  font-family:"Courier New",monospace!important;
+  font-weight:900!important;
+  text-transform:uppercase;
+  text-decoration:none!important;
+}
+.game_frame { border:3px solid #3a2732!important; border-radius:0!important; }
+.screenshot_list img,.screenshot img,.game_thumb img { image-rendering:pixelated; }
+@media(max-width:700px) {
+  .formatted_description { padding:12px!important; }
+}

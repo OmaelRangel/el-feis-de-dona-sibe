@@ -1,0 +1,95 @@
+/* Hexlands itch.io theme — colors sampled from the PICO-8 game screen. */
+:root {
+  --hex-ink: #f3e9d2;
+  --hex-sea: #111b3b;
+  --hex-deep: #09112a;
+  --hex-panel: #17264c;
+  --hex-blue: #258fdc;
+  --hex-cyan: #29b8f3;
+  --hex-grass: #16c941;
+  --hex-road: #ffd52e;
+  --hex-orange: #ff9800;
+  --hex-pink: #ff0060;
+}
+
+html { background: var(--hex-deep) !important; }
+body {
+  color: var(--hex-ink) !important;
+  background-color: var(--hex-sea) !important;
+  background-image: radial-gradient(circle, rgba(22,201,65,.34) 1px, transparent 1.5px) !important;
+  background-size: 18px 18px !important;
+  font-family: Arial, sans-serif !important;
+}
+
+#wrapper, #page, .game_page { max-width: 1120px; box-sizing: border-box; }
+#wrapper { padding: 18px 24px 36px; }
+#header, #page_header, .header_outer, header, .header {
+  background: var(--hex-deep) !important;
+  border-bottom: 4px solid var(--hex-cyan) !important;
+}
+
+h1, h2, h3, .game_title {
+  color: var(--hex-ink) !important;
+  font-family: "Courier New", monospace !important;
+  font-weight: 900 !important;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+}
+h1, .game_title {
+  display: inline-block;
+  padding: 9px 12px;
+  color: var(--hex-ink) !important;
+  background: var(--hex-blue) !important;
+  border: 3px solid var(--hex-deep) !important;
+  box-shadow: 4px 4px 0 var(--hex-road) !important;
+}
+a { color: var(--hex-cyan) !important; }
+a:hover { color: var(--hex-road) !important; }
+
+.game_frame, .game_area, .game_info_panel, .game_info_panel_widget,
+.formatted_description, .game_comments, .game_devlog {
+  color: var(--hex-ink) !important;
+  background-color: var(--hex-panel) !important;
+  border: 3px solid var(--hex-deep) !important;
+  border-radius: 0 !important;
+  box-shadow: 5px 5px 0 rgba(0,0,0,.45) !important;
+}
+.game_frame { padding: 8px !important; }
+.game_area { padding: 14px !important; }
+.formatted_description { padding: 16px 18px !important; line-height: 1.65 !important; }
+.game_info_panel_widget { padding: 12px !important; }
+
+a[href$="/purchase"], a[href*="/purchase?"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  min-height: 48px;
+  line-height: 1.2 !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+  color: var(--hex-deep) !important;
+  background: var(--hex-road) !important;
+  border: 3px solid var(--hex-deep) !important;
+  border-radius: 0 !important;
+  box-shadow: 4px 4px 0 var(--hex-orange) !important;
+  padding: 10px 16px !important;
+  font-family: "Courier New", monospace !important;
+  font-weight: 900 !important;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+}
+a[href$="/purchase"]:hover, a[href*="/purchase?"]:hover {
+  color: var(--hex-deep) !important;
+  background: #ffe580 !important;
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--hex-orange) !important;
+}
+.screenshot_list img, .screenshot img, .game_thumb img { image-rendering: pixelated; }
+
+@media (max-width: 700px) {
+  #wrapper { padding: 10px 12px 24px; }
+  h1, .game_title { font-size: 1rem; }
+  .formatted_description { padding: 12px !important; }
+}

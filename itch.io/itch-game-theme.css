@@ -1,0 +1,121 @@
+/* Shared project-page treatment inspired by Máscara Maldita en el Medusas. */
+:root {
+  --archive-plum: #4a1f33;
+  --archive-blue: #3b5998;
+  --archive-ink: #29232d;
+  --archive-paper: #f5f4f6;
+  --archive-pink: #b15a99;
+  --archive-night: #17121a;
+}
+
+body {
+  background: var(--archive-plum);
+  color: var(--archive-ink);
+  font-family: "Anonymous Pro", monospace;
+}
+
+.header {
+  background: var(--archive-blue);
+  border-bottom: 4px solid #271b32;
+}
+
+.game_title,
+#game_title {
+  color: var(--archive-paper) !important;
+  text-shadow: 2px 2px 0 #271b32;
+}
+
+#game_frame,
+.embed {
+  margin: 22px auto 18px;
+}
+
+#game_frame {
+  background: var(--archive-night);
+  border: 4px solid #2a2031;
+  box-shadow: 0 0 0 2px var(--archive-pink), 7px 7px 0 #26131f;
+}
+
+#game_purchase,
+.game_purchase {
+  margin: 22px auto;
+  padding: 18px;
+  border: 2px solid #4b3456;
+  border-radius: 0;
+  background: var(--archive-paper);
+  box-shadow: 5px 5px 0 #281622;
+  text-align: center;
+}
+
+#game_purchase .button,
+.game_purchase .button,
+#game_purchase input[type="submit"],
+.game_purchase input[type="submit"] {
+  display: inline-block;
+  min-height: 48px;
+  padding: 13px 24px;
+  border: 3px solid #2b2030;
+  border-radius: 0;
+  background: var(--archive-pink);
+  box-shadow: 4px 4px 0 #39203a;
+  color: #fff !important;
+  font: 700 16px/1.25 "Anonymous Pro", monospace;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#game_purchase .button:hover,
+.game_purchase .button:hover,
+#game_purchase input[type="submit"]:hover,
+.game_purchase input[type="submit"]:hover {
+  background: var(--archive-blue);
+}
+
+.formatted_description {
+  padding: clamp(18px, 3vw, 30px);
+  border-top: 5px solid var(--archive-blue);
+  background: var(--archive-paper);
+  color: var(--archive-ink);
+  font-family: "Anonymous Pro", monospace;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.formatted_description h1,
+.formatted_description h2,
+.formatted_description h3 {
+  color: var(--archive-blue);
+  line-height: 1.25;
+}
+
+.formatted_description::before {
+  content: "RECOVERED GAME FILE · GNOMAEL GAMES";
+  display: block;
+  margin-bottom: 10px;
+  color: var(--archive-pink);
+  font: 700 11px/1.4 "Anonymous Pro", monospace;
+  letter-spacing: .08em;
+}
+
+.formatted_description p:first-of-type {
+  margin-top: 0;
+  color: var(--archive-blue);
+  font-size: 1.1em;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  #game_purchase,
+  .game_purchase {
+    margin: 16px 8px;
+    padding: 14px;
+  }
+
+  #game_purchase .button,
+  .game_purchase .button,
+  #game_purchase input[type="submit"],
+  .game_purchase input[type="submit"] {
+    width: 100%;
+    font-size: 15px;
+  }
+}

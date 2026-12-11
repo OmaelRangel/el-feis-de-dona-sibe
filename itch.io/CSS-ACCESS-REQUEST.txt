@@ -1,0 +1,12 @@
+Subject: Request for custom CSS access on omael.itch.io
+
+Hello itch.io Support,
+
+I'd like to request access to the custom CSS editor for my creator profile, https://omael.itch.io.
+
+I want to style the profile content and game cards as a Ciudad Monstruo evidence archive, while keeping the PICO-8 pixel-art thumbnails clear and playable. The built-in theme editor does not support the custom evidence labels or the police-tape footer at the end of the page.
+
+I understand that I must keep the page accessible and readable. I will not use CSS to alter itch.io's built-in site UI; the styles will be limited to the visuals of my profile content.
+
+Thank you,
+Omael
