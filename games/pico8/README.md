@@ -14,10 +14,10 @@ Fuentes descargadas desde el panel de creador de itch.io el 10 de diciembre de 2
 | PacMaze | [GitHub](https://github.com/OmaelRangel/pacmaze) | [Página](https://omael.itch.io/pacmaze) | [pacmaze.p8](pacmaze/pacmaze.p8) |
 | Paint 'em | [GitHub](https://github.com/OmaelRangel/paint-em) | [Página](https://omael.itch.io/paintem) | [paintem.p8](paint-em/paintem.p8) |
 | Sarlacc | [GitHub](https://github.com/OmaelRangel/sarlacc) | [Página](https://omael.itch.io/sarlacc) | [sarlacc.p8](sarlacc/sarlacc.p8) |
-| Squid! Escape! Fight! | — | [Página](https://omael.itch.io/squid) | [squid.p8](squid-escape-fight/squid.p8) |
-| TIE Fighter vs. Asteroids | — | [Página](https://omael.itch.io/tiefighter) | [tie_fighter_vs_asteroids.p8](tie-fighter-vs-asteroids/tie_fighter_vs_asteroids.p8) |
-| Vampire | — | [Página](https://omael.itch.io/vampire) | [vampire.p8](vampire/vampire.p8) |
-| Virus Hunter | — | [Página](https://omael.itch.io/virus) | [virus.p8](virus-hunter/virus.p8) |
-| Z64 | — | [Página](https://omael.itch.io/z) | [z.p8](z64/z.p8) |
+| Squid! Escape! Fight! | [GitHub](https://github.com/OmaelRangel/squid-escape-fight) | [Página](https://omael.itch.io/squid) | [squid.p8](squid-escape-fight/squid.p8) |
+| TIE Fighter vs. Asteroids | [GitHub](https://github.com/OmaelRangel/tie-fighter-vs-asteroids) | [Página](https://omael.itch.io/tiefighter) | [tie_fighter_vs_asteroids.p8](tie-fighter-vs-asteroids/tie_fighter_vs_asteroids.p8) |
+| Vampire | [GitHub](https://github.com/OmaelRangel/vampire) | [Página](https://omael.itch.io/vampire) | [vampire.p8](vampire/vampire.p8) |
+| Virus Hunter | [GitHub](https://github.com/OmaelRangel/virus-hunter) | [Página](https://omael.itch.io/virus) | [virus.p8](virus-hunter/virus.p8) |
+| Z64 | [GitHub](https://github.com/OmaelRangel/z64) | [Página](https://omael.itch.io/z) | [z.p8](z64/z.p8) |
 
 El cartucho de BB-8 estaba subido en itch.io como archivo de tipo **Source code** con un nombre formado por texto de código y sin extensión; aquí se llama `droidrunner.p8`. El archivo de FR█GS se llamaba `fr€gs.p8`; aquí se llama `frgs.p8` para facilitar su uso en distintos sistemas.
