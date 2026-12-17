@@ -19,7 +19,6 @@ Fuentes descargadas desde el panel de creador de itch.io el 10 de diciembre de 2
 | Vampire | [GitHub](https://github.com/OmaelRangel/vampire) | [Página](https://omael.itch.io/vampire) | [vampire.p8](vampire/vampire.p8) |
 | Virus Hunter | [GitHub](https://github.com/OmaelRangel/virus-hunter) | [Página](https://omael.itch.io/virus) | [virus.p8](virus-hunter/virus.p8) |
 | Z64 | [GitHub](https://github.com/OmaelRangel/z64) | [Página](https://omael.itch.io/z) | [z.p8](z64/z.p8) |
-
 | Pokédex Data Viewer | [GitHub](https://github.com/OmaelRangel/pokedex-data-viewer) | [Página](https://omael.itch.io/pokedex-viewer) | [pokedex.p8](https://github.com/OmaelRangel/pokedex-data-viewer/blob/main/pokedex.p8) |
 | Pokémon Card Duel | [GitHub](https://github.com/OmaelRangel/pokemon-card-duel) | [Página](https://omael.itch.io/pokemon-card-duel) | [poke1.p8](https://github.com/OmaelRangel/pokemon-card-duel/blob/main/poke1.p8) |
 | Fantasy Card Duel | [GitHub](https://github.com/OmaelRangel/fantasy-card-duel) | [Página](https://omael.itch.io/fantasy-card-duel) | [cards7.p8](https://github.com/OmaelRangel/fantasy-card-duel/blob/main/cards7.p8) |
