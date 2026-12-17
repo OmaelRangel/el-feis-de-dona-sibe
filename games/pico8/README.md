@@ -20,4 +20,14 @@ Fuentes descargadas desde el panel de creador de itch.io el 10 de diciembre de 2
 | Virus Hunter | [GitHub](https://github.com/OmaelRangel/virus-hunter) | [Página](https://omael.itch.io/virus) | [virus.p8](virus-hunter/virus.p8) |
 | Z64 | [GitHub](https://github.com/OmaelRangel/z64) | [Página](https://omael.itch.io/z) | [z.p8](z64/z.p8) |
 
+| Pokédex Data Viewer | [GitHub](https://github.com/OmaelRangel/pokedex-data-viewer) | [Página](https://omael.itch.io/pokedex-viewer) | [pokedex.p8](https://github.com/OmaelRangel/pokedex-data-viewer/blob/main/pokedex.p8) |
+| Pokémon Card Duel | [GitHub](https://github.com/OmaelRangel/pokemon-card-duel) | [Página](https://omael.itch.io/pokemon-card-duel) | [poke1.p8](https://github.com/OmaelRangel/pokemon-card-duel/blob/main/poke1.p8) |
+| Fantasy Card Duel | [GitHub](https://github.com/OmaelRangel/fantasy-card-duel) | [Página](https://omael.itch.io/fantasy-card-duel) | [cards7.p8](https://github.com/OmaelRangel/fantasy-card-duel/blob/main/cards7.p8) |
+| Kaiju Radar | [GitHub](https://github.com/OmaelRangel/kaiju-radar) | [Página](https://omael.itch.io/kaiju-radar) | [kaijutsu8.p8](https://github.com/OmaelRangel/kaiju-radar/blob/main/kaijutsu8.p8) |
+| Cyclops: X-Men Platformer | [GitHub](https://github.com/OmaelRangel/cyclops-x-men-platformer) | [Página](https://omael.itch.io/cyclops-platformer) | [xmen9.p8](https://github.com/OmaelRangel/cyclops-x-men-platformer/blob/main/xmen9.p8) |
+| Zombie Match | [GitHub](https://github.com/OmaelRangel/zombie-match) | [Página](https://omael.itch.io/zombie-match) | [zombiematch.p8](https://github.com/OmaelRangel/zombie-match/blob/main/zombiematch.p8) |
+| Worms of Yuggoth | [GitHub](https://github.com/OmaelRangel/worms-from-orbit) | [Página](https://omael.itch.io/worms-from-orbit) | [worms3.p8](https://github.com/OmaelRangel/worms-from-orbit/blob/main/worms3.p8) |
+
+Los siete cartuchos recientes se cotejaron con las exportaciones web de itch.io. Las fuentes enlazadas están en sus repositorios individuales.
+
 El cartucho de BB-8 estaba subido en itch.io como archivo de tipo **Source code** con un nombre formado por texto de código y sin extensión; aquí se llama `droidrunner.p8`. El archivo de FR█GS se llamaba `fr€gs.p8`; aquí se llama `frgs.p8` para facilitar su uso en distintos sistemas.
