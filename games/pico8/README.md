@@ -26,7 +26,11 @@ Fuentes descargadas desde el panel de creador de itch.io el 10 de diciembre de 2
 | Cyclops: X-Men Platformer | [GitHub](https://github.com/OmaelRangel/cyclops-x-men-platformer) | [Página](https://omael.itch.io/cyclops-platformer) | [xmen9.p8](https://github.com/OmaelRangel/cyclops-x-men-platformer/blob/main/xmen9.p8) |
 | Zombie Match | [GitHub](https://github.com/OmaelRangel/zombie-match) | [Página](https://omael.itch.io/zombie-match) | [zombiematch.p8](https://github.com/OmaelRangel/zombie-match/blob/main/zombiematch.p8) |
 | Worms of Yuggoth | [GitHub](https://github.com/OmaelRangel/worms-from-orbit) | [Página](https://omael.itch.io/worms-from-orbit) | [worms3.p8](https://github.com/OmaelRangel/worms-from-orbit/blob/main/worms3.p8) |
+| Ranata the Frog and the Broken Forest | [GitHub](https://github.com/OmaelRangel/ranata-the-frog) | [Página](https://omael.itch.io/ranata) | [ranata.p8](https://github.com/OmaelRangel/ranata-the-frog/blob/main/ranata.p8) |
+| Mental Health | [GitHub](https://github.com/OmaelRangel/mental-health) | [Página](https://omael.itch.io/mental-health) | [mental.p8](https://github.com/OmaelRangel/mental-health/blob/main/mental.p8) |
 
 Los siete cartuchos recientes se cotejaron con las exportaciones web de itch.io. Las fuentes enlazadas están en sus repositorios individuales.
+
+Ranata incluye el cartucho del ZIP publicado. Mental Health contiene un cartucho editable recuperado de la exportación web con PICO-8.
 
 El cartucho de BB-8 estaba subido en itch.io como archivo de tipo **Source code** con un nombre formado por texto de código y sin extensión; aquí se llama `droidrunner.p8`. El archivo de FR█GS se llamaba `fr€gs.p8`; aquí se llama `frgs.p8` para facilitar su uso en distintos sistemas.
